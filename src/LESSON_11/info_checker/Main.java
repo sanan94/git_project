@@ -6,7 +6,7 @@ public class Main {
         System.out.println(dtcheck.check("test"));
         System.out.println(dtcheck.check(""));
 
-        DataCheck <Integer>  dtchec = (num)->num>0;
+        DataCheck<Integer>   dtchec = (num)->num>0;
         System.out.println(dtchec.check(1));
         System.out.println(dtchec.check(-5));
 
