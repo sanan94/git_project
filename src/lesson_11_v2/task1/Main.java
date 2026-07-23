@@ -1,4 +1,4 @@
-package LESSON_11;
+package lesson_11_v2.task1;
 
 public class Main {
     public static void main(String[] args) {
@@ -16,5 +16,7 @@ public class Main {
             System.out.println(x*y);
         };
                 calc2.calc(15,8) ;
+
+
     }
 }
